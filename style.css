@@ -232,3 +232,20 @@ footer {
 .faq-item h4 {
     color: #ff6600;
 }
+
+.btn-whatsapp {
+    display: inline-block;
+    background-color: #25d366; /* Color oficial de WhatsApp */
+    color: white;
+    padding: 15px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+    transition: transform 0.3s;
+}
+
+.btn-whatsapp:hover {
+    transform: scale(1.05); /* El botón crece un poquito al pasar el mouse */
+    background-color: #128c7e;
+}
